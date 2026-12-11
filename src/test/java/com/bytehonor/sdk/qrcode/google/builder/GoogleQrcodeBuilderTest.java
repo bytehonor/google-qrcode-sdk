@@ -1,10 +1,11 @@
 package com.bytehonor.sdk.qrcode.google.builder;
 
-import static org.junit.Assert.assertTrue;
+
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.io.File;
 
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 
 import com.bytehonor.sdk.qrcode.google.model.QrcodeRequest;
 
@@ -18,7 +19,7 @@ public class GoogleQrcodeBuilderTest {
         GoogleQrcodeBuilder.build(reuqest);
 
         File file = new File(destPath);
-        assertTrue("testBuildWithLogo", file.exists());
+        assertTrue(file.exists(), "testBuildWithLogo");
     }
 
     @Test
@@ -28,7 +29,7 @@ public class GoogleQrcodeBuilderTest {
         GoogleQrcodeBuilder.build(reuqest);
 
         File file = new File(destPath);
-        assertTrue("testBuild", file.exists());
+        assertTrue(file.exists(), "testBuild");
     }
 
 }

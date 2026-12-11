@@ -1,8 +1,8 @@
 package com.bytehonor.sdk.qrcode.google.exception;
 
-import static org.junit.Assert.assertTrue;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 
 public class QrcodeSdkExceptionTest {
 
@@ -10,7 +10,7 @@ public class QrcodeSdkExceptionTest {
     public void testGetCode() {
         QrcodeSdkException se = new QrcodeSdkException("test");
 
-        assertTrue("testGetCode should return 'true'", se != null);
+        assertTrue(se != null);
     }
 
 }
